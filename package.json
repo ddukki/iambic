@@ -58,7 +58,7 @@
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "tsx": "^4.22.0",
-    "typescript": "^5.4.0",
+    "typescript": "^7.0.2",
     "vite": "^5.0.0",
     "vitest": "^1.0.0"
   },
